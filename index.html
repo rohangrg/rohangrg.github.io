@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloverjar Games</title>
+<meta name="description" content="Cloverjar Games makes cosy puzzle games. Our first game is Jar Swarm: Ladybird Puzzle.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%80%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#2a1a5e;--deep:#1c1140;--fg:#fff;--muted:#c9bff0;--gold:#ffc83d;--green:#3fcf6a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#4a2fa0 0%,var(--bg) 55%,var(--deep) 100%);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+main{max-width:980px;margin:0 auto;padding:48px 20px 40px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:40px}
+.mark{width:44px;height:44px;border-radius:14px;background:var(--green);display:grid;place-items:center;font-size:26px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18)}
+.studio{font-weight:800;font-size:1.25rem;letter-spacing:.01em}
+.hero{border-radius:22px;overflow:hidden;box-shadow:0 18px 50px rgba(10,4,40,.55);display:block;width:100%;height:auto}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;margin:32px 0 8px}
+.lede{color:var(--muted);margin:0 0 20px;max-width:34em}
+.soon{display:inline-block;background:var(--gold);color:#3a2300;font-weight:800;padding:10px 18px;border-radius:999px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:36px 0}
+.shots img{width:100%;height:auto;border-radius:16px;box-shadow:0 10px 30px rgba(10,4,40,.5)}
+footer{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 24px;color:var(--muted);font-size:.95rem}
+a{color:#fff}
+@media (max-width:600px){.shots{grid-template-columns:repeat(3,1fr);gap:8px}main{padding-top:28px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="mark" aria-hidden="true">🍀</div><div class="studio">Cloverjar Games</div></header>
+
+<img class="hero" src="img/jar-swarm.jpg" width="1024" height="500" alt="Jar Swarm: a swarm of colourful ladybirds flying toward the game's logo">
+
+<h1>Jar Swarm: Ladybird Puzzle</h1>
+<p class="lede">Tap a jar, free its ladybirds, and watch them carry the picture away, block by block.</p>
+<span class="soon">Coming soon to Google Play</span>
+
+<div class="shots">
+<img src="img/shot-carry.jpg" width="540" height="960" alt="A ladybird carrying a red block">
+<img src="img/shot-gallery.jpg" width="540" height="960" alt="Pixel pictures of a tiger cub, frog and whale">
+<img src="img/shot-tricky.jpg" width="540" height="960" alt="Jars tied with rope, a locked jar and a mystery jar">
+</div>
+
+<footer>
+<span>Support: <a href="mailto:two2coders@gmail.com">two2coders@gmail.com</a></span>
+<a href="privacy/">Privacy policy</a>
+<span>© 2026 Cloverjar Games</span>
+</footer>
+</main>
+</body>
+</html>

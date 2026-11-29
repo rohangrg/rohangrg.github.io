@@ -1,0 +1,2 @@
+# app-ads.txt for Cloverjar Games (Jar Swarm: Ladybird Puzzle)
+# Ad network lines are added here once the AppLovin MAX account is set up.
