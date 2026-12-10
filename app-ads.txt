@@ -1,4 +1,5 @@
-# app-ads.txt for Cloverjar Games (Jar Swarm: Ladybird Puzzle)
+# app-ads.txt for Cloverjar Games (Jar Swarm: Ladybird Puzzle; Thread Away)
+ownerdomain=rohangrg.github.io
 # Unity Ads (via Unity LevelPlay): copied from Unity dashboard > Monetization > Settings > app-ads.txt, 30 Nov 2026
 dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
 appnexus.com, 6849, RESELLER
@@ -163,3 +164,5 @@ ogury.com, 065d4ff5-a269-44be-9634-9d4d7af2dfc3, RESELLER
 thunder-monetize.com, 2158729563, RESELLER
 netmarvel.com, 1011828, RESELLER, ca3509163a633862
 thebrave.io, 1234634, RESELLER, c25b2154543746ac
+# ironSource Ads (LevelPlay account publisher ID, ironSource platform > Account > API), 10 Dec 2026
+ironsrc.com, 705753, DIRECT
