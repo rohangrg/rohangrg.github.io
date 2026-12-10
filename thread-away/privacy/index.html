@@ -26,7 +26,7 @@ th{background:var(--head)}
 
 <h2>The short version</h2>
 <ul>
-<li>There are no accounts and no login. We never ask for your name, email, phone number, contacts, photos or precise location. The profile name, avatar and country you pick in the game stay on your phone.</li>
+<li>There are no game accounts. If you use Google Play Games, the game signs in with it to keep a copy of your progress in your Google account. We never ask for your name, email, phone number, contacts, photos or precise location. The profile name, avatar and country you pick in the game stay with your progress.</li>
 <li>The game uses services from Google and Unity to show ads, sell the optional Remove Ads item, count how the game is played and fix crashes. These services collect device and usage data, described below.</li>
 <li>In the European Economic Area, the UK and Switzerland, the game asks before ad partners and analytics use your data. You can change your answer any time in Settings &gt; Privacy choices.</li>
 <li>Rewarded videos are always your choice. Remove Ads turns off the ads between levels.</li>
@@ -34,7 +34,7 @@ th{background:var(--head)}
 </ul>
 
 <h2>1. What stays on your phone</h2>
-<p>Your progress (levels, pictures, hearts, streak, profile, settings and whether you bought Remove Ads) is saved in a file on your phone. Uninstalling the game deletes it. If Android backup is on, Android may back the file up to your Google account under Google's policy. Daily reminders are scheduled on the phone itself; no server sends them, and you can turn them off in Settings or in Android's notification settings.</p>
+<p>Your progress (levels, pictures, hearts, streak, profile, settings and whether you bought Remove Ads) is saved in a file on your phone. Uninstalling the game deletes it. If Android backup is on, Android may back the file up to your Google account under Google's policy. If you are signed in to Google Play Games, the game also saves a copy of your progress (the same file) to Google Play Games Saved Games, stored in your Google account, so you can carry on after reinstalling or on a new phone. Daily reminders are scheduled on the phone itself; no server sends them, and you can turn them off in Settings or in Android's notification settings.</p>
 
 <h2>2. Services that collect data</h2>
 <div class="t"><table>
@@ -43,6 +43,7 @@ th{background:var(--head)}
 <tr><td>Google Analytics for Firebase (Google LLC)</td><td>An app-instance ID (not the advertising ID) and the Player ID; game events such as levels started, won or lost, hints and ads watched, and purchases (product and price); device model, OS version, language and country; approximate location worked out from a masked IP address</td><td>To understand how the game is played, find levels that are too hard and measure performance</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
 <tr><td>Firebase Crashlytics (Google LLC)</td><td>Crash reports: stack traces, app state and device details at the moment of a crash, a Crashlytics installation ID and the Player ID</td><td>To find and fix crashes</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
 <tr><td>Google Play Billing, through Unity In-App Purchasing (Google LLC; Unity Technologies)</td><td>Google Play takes your payment; we never see card or bank details. We receive the product bought, an order ID and a purchase token. Unity IAP also collects purchase history, device identifiers and diagnostics</td><td>To deliver and restore Remove Ads and prevent fraud</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></td></tr>
+<tr><td>Google Play Games Services, Saved Games (Google LLC)</td><td>Your Play Games player identity (handled by Google; we do not receive your email) and the saved copy of your game progress</td><td>To sign you in with Play Games and keep your progress in the cloud</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
 <tr><td>Google Play In-App Review (Google LLC)</td><td>If you choose to rate the game, Google Play collects your rating and review. We never receive them through the game</td><td>To let you post a review</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
 </table></div>
 <p>We do not sell your data for money. Unity's ad system receives device and ad data so that advertisers can bid on and show ads, and may use it to personalize ads unless you said no (section 3) or turned off your advertising ID (section 4).</p>
@@ -57,6 +58,7 @@ th{background:var(--head)}
 <li><strong>Unity Ads:</strong> every Unity ad shows a privacy (i) button that opens Unity's privacy choices.</li>
 <li><strong>Ads in general:</strong> rewarded videos are optional; Remove Ads turns off the ads between levels.</li>
 <li><strong>Notifications:</strong> turn reminders off in the game's Settings or in Android.</li>
+<li><strong>Cloud save:</strong> if you do not want a cloud copy, don't sign in to Google Play Games, or delete the game's data in the Play Games app (Settings &gt; Delete Play Games account and data, or per game).</li>
 </ul>
 
 <h2>5. Children</h2>
@@ -66,12 +68,13 @@ th{background:var(--head)}
 <ul>
 <li>Analytics events: 2 months in detailed form, then deleted; only totals (such as how many players finished a level) are kept.</li>
 <li>Crash reports: about 90 days.</li>
+<li>Cloud save: in your Google account until you delete it in Google Play Games.</li>
 <li>Ad data: kept by Unity under its own policy.</li>
 <li>Support emails: until your question is answered, then up to 12 months.</li>
 </ul>
 
 <h2 id="delete">7. Deleting your data and other rights</h2>
-<p>You can ask us to access, correct or delete your data, or to stop processing it. Email <a href="mailto:two2coders@gmail.com">two2coders@gmail.com</a> with the Player ID from Settings; with no accounts, that ID is how we find your data. Within 30 days we will request deletion of the analytics and crash data linked to it and confirm by email. Google may take up to 180 days to remove it from backups. Ad data is held by Unity: use the (i) button in any ad or Unity's privacy page above. Uninstalling the game deletes everything stored on your phone. You can also complain to your local data protection authority.</p>
+<p>You can ask us to access, correct or delete your data, or to stop processing it. Email <a href="mailto:two2coders@gmail.com">two2coders@gmail.com</a> with the Player ID from Settings; with no accounts, that ID is how we find your data. Within 30 days we will request deletion of the analytics and crash data linked to it and confirm by email. Google may take up to 180 days to remove it from backups. Ad data is held by Unity: use the (i) button in any ad or Unity's privacy page above. Uninstalling the game deletes everything stored on your phone; a Play Games cloud copy stays in your Google account until you delete it in the Play Games app. You can also complain to your local data protection authority.</p>
 
 <h2>8. Security and transfers</h2>
 <p>All the services above send data over encrypted connections (TLS). They may process data in the United States and other countries, under safeguards such as the EU Standard Contractual Clauses.</p>
